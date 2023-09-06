@@ -12,9 +12,9 @@
     - Konfigurasi Internet Pada Virtual Machine
     - Sinkronisasi folder
     - Provisioning aplikasi pada virtual machine
-    - Referensi
     - Soal Latihan
     - Tugas
+    - Referensi
 - **Modul 2 - Ansible**
 - **Modul 3 - Docker**
 - **Modul 4 - Openstack**
