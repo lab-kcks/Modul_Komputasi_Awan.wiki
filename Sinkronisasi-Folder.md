@@ -11,8 +11,8 @@ Menjadi seperti berikut: <br>
    mkdir src
    echo "hello world" >> src/index.html
    ```
-4. Jalankan virtualisasi.
+4. Jalankan virtualisasi. <br>
 `vagrant up`
-5. Masuk ke dalam virtualisasi.
+5. Masuk ke dalam virtualisasi. <br>
 `vagrant ssh`
 6. Lakukan perubahan pada file src/index.html di komputer host, kemudian cek file index.html yang berada pada folder /var/www di virtual machine. Kedua file akan berisi data yang sama, karena telah tersinkronisasi.
