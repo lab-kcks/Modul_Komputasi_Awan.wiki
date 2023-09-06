@@ -87,5 +87,4 @@ end
 `config.vm.box = "base"` <br>
 menjadi seperti berikut:
 `config.vm.box = "hashicorp/precise64"`
-8. Simpan file Vagrantfile
-8. 
+8. Simpan file Vagrantfile.
