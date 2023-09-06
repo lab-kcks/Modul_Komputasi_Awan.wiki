@@ -1,1 +1,1 @@
-[Home](https://github.com/Kota-Cerdas-dan-Keamanan-Siber/Modul_Komputasi_Awan/wiki)
+[Home](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki)
