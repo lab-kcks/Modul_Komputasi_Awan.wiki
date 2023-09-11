@@ -11,7 +11,6 @@ Modul 1
 * [Sinkronisasi Folder](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Sinkronisasi-Folder)
 * [Provisioning Aplikasi Pada Virtual Machine](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Provisioning-Aplikasi-Pada-Virtual-Machine)
 * [Soal Latihan]()
-* [Tugas]()
 * [Referensi]()
 
 Modul 2
