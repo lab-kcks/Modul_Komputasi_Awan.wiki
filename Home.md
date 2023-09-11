@@ -13,7 +13,6 @@
     - Sinkronisasi folder
     - Provisioning aplikasi pada virtual machine
     - Soal Latihan
-    - Tugas
     - Referensi
 - **Modul 2 - Ansible**
 - **Modul 3 - Docker**
