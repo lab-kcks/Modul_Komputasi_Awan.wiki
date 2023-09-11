@@ -81,10 +81,10 @@ Setelah menjalankan perintah diatas akan dibuat file baru bernama Vagrantfile.
      end
    ```
 5. Pada contoh kasus ini kita ingin menggunakan os Ubuntu (20.04) Precise 64 bit. Maka dari itu kita perlu download Vagrant Box terlebih dahulu. Dengan cara: <br>
-`vagrant box add hashicorp/focal64`
+`vagrant box add ubuntu/focal64`
 6. Kemudian jika box mendukung lebih dari satu provider akan ditanyakan provider yang akan digunakan. Pilih provider virtualbox.
 7. Setting box pada Vagrant file dengan cara ganti vm.box yang awalnya base menjadi hashicorp/precise64. <br>
 `config.vm.box = "base"` <br>
 menjadi seperti berikut: <br>
-`config.vm.box = "hashicorp/focal64"`
+`config.vm.box = "ubuntu/focal64"`
 8. Simpan file Vagrantfile.
