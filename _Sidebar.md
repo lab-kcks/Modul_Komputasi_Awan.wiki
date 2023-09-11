@@ -10,8 +10,8 @@ Modul 1
 * [Konfigurasi Internet Pada Virtual Machine](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Konfigurasi-Internet-Pada-Virtual-Machine)
 * [Sinkronisasi Folder](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Sinkronisasi-Folder)
 * [Provisioning Aplikasi Pada Virtual Machine](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Provisioning-Aplikasi-Pada-Virtual-Machine)
-* [Soal Latihan]()
-* [Referensi]()
+* [Soal Latihan](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Soal-Latihan)
+* [Referensi](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Referensi)
 
 Modul 2
 
