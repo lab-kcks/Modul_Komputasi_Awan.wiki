@@ -15,7 +15,7 @@ Modul 1
 
 Modul 2
 
-* [Dasar Teori]()
+* [Dasar Teori](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Dasar-Teori-%E2%80%90-Ansible)
 * [Installasi]()
 * [Membuat Virtualisasi]()
 * [Konfigurasi Resource Virtual Machine]()
