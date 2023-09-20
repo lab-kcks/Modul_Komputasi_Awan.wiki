@@ -2,6 +2,8 @@
 
 Ansible dapat diinstall pada perangkat dengan OS UNIX-based yang mencakup RedHat, Debian, Ubuntu, macOS, BSD, Windows Subsystem for Linux (WSL) dengan requirement sudah terinstall Python versi 3.9 atau yang lebih baru. Ansible tidak dapat diinstall pada Windows secara langsung tanpa WSL. Dengan demikian, disarankan untuk tidak menggunakan Windows sebagai OS perangkat utama yang akan mengontrol seluruh task Ansible.
 
+***
+
 ### 1. Cara Installasi dengan `pip`
 
 Untuk melakukan installasi Ansible secara umum untuk semua OS yang disupport, ikuti langkah-langkah berikut.
@@ -31,6 +33,8 @@ python3 -m pip install --user ansible
 ```bash
 ansible --version
 ```
+
+***
 
 ### 2. Cara Installasi Lain untuk Ubuntu or Debian
 
@@ -69,6 +73,8 @@ ansible --version
 **NOTE**
 * Ansible versi terbaru saat ini mendukung Ubuntu 18.04, 20.04, dan yang lebih baru.
 * Apabila menggunakan versi Ubuntu yang lebih lama, ubah `software-properties-common` menjadi `python-software-properties`. 
+
+***
 
 ### 3. Cara Installasi untuk WSL
 
