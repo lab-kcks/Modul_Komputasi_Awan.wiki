@@ -42,7 +42,7 @@ Untuk melakukan installasi Ansible pada Linux Ubuntu atau Debian-based, ikuti la
 sudo apt-get update
 ```
 
-2. Install dependecies untuk Ansible
+2. Install dependency untuk Ansible
 
 ```bash
 sudo apt-get install software-properties-common
