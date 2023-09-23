@@ -17,12 +17,7 @@ Modul 2
 
 * [Dasar Teori](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Dasar-Teori-%E2%80%90-Ansible)
 * [Installasi](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Installasi-Ansible)
-* [Membuat Virtualisasi]()
-* [Konfigurasi Resource Virtual Machine]()
-* [Cara Bermain]()
-* [Konfigurasi Internet Pada Virtual Machine]()
-* [Sinkronisasi Folder]()
-* [Provisioning Aplikasi Pada Virtual Machine]()
+* [Cara Bermain](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Cara-Bermain-%E2%80%90-Ansible)
 * [Soal Latihan]()
 * [Tugas]()
 * [Referensi]()
