@@ -82,3 +82,14 @@ test:
     bar.example.com:
     three.example.com:
 ```
+
+## Playbooks
+
+### Definisi
+
+Playbooks adalah file yang digunakan oleh Ansible untuk mendeploy dan mengkonfigurasi node pada sebuah inventory. Jika kita ingin mengeksekusi perintah lebih dari satu kali, kita dapat membuat playbook. Playbook dapat digunakan untuk:
+
+- Membuat konfigurasi
+- Mengorkestrasi langkah-langkah pada proses manual di banyak machine dengan urutan yang ditentukan.
+- Mengeksekusi task secara syncronus atau asyncronus.
+
