@@ -17,6 +17,7 @@ Modul 2
 
 * [Dasar Teori](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Dasar-Teori-%E2%80%90-Ansible)
 * [Installasi](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Installasi-Ansible)
+* [Terminologi Dasar](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Terminologi-Dasar-%E2%80%90-Ansible)
 * [Cara Bermain](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Cara-Bermain-%E2%80%90-Ansible)
 * [Soal Latihan]()
 * [Tugas]()
