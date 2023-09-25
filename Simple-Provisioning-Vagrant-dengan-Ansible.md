@@ -28,6 +28,9 @@ vagrant init ubuntu/focal64
 
 Setelah command di atas dijalankan, maka akan terbuat Vagrantfile secara otomatis.
 
+NOTE:
+- `ubuntu/focal64` adalah versi ubuntu 20.04.6 LTS.
+
 ### 4. Buka Vagrantfile dan edit seperti di bawah ini.
 
 ```bash
@@ -71,6 +74,7 @@ Kemudian, kita edit file tersebut sehingga menjadi seperti ini.
 NOTE:
 - `become` diset true agar ansible mendapatkan privilege superuser atau root.
 - `state` adalah status dari aplikasi. Di atas kita set latest untuk mendapatkan aplikasi dengan versi paling baru.
+- `update_cache` adalah modul yang memberikan ansible intruksi untuk menjalankan perintah yang ekuivalen dengan `sudo apt update` sebelum menginstall nginx.
 
 ### 6. Kemudian jalankan vagrant
 
