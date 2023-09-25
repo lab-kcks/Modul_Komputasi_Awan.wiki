@@ -20,7 +20,7 @@ Modul 2
 * [Terminologi Dasar](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Terminologi-Dasar-%E2%80%90-Ansible)
 * [Simple Provisioning Vagrant dengan Ansible](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Simple-Provisioning-Vagrant-dengan-Ansible)
 * [Soal Latihan](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Soal-Latihan-Ansible)
-* [Referensi]()
+* [Referensi](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Referensi-Ansible)
 
 Modul 3
 
