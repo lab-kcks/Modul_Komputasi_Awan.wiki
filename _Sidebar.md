@@ -19,6 +19,7 @@ Modul 2
 * [Installasi](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Installasi-Ansible)
 * [Terminologi Dasar](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Terminologi-Dasar-%E2%80%90-Ansible)
 * [Simple Provisioning Vagrant dengan Ansible](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Simple-Provisioning-Vagrant-dengan-Ansible)
+* [Provisioning Multiple VM dengan Ansible](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Provisioning-Multiple-VM-dengan-Ansible)
 * [Soal Latihan](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Soal-Latihan-Ansible)
 * [Referensi](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Referensi-Ansible)
 
