@@ -32,8 +32,50 @@ worker2 ansible_host=[IP VM 2] ansible_ssh_user=worker ansible_become_pass=worke
 ansible -i ./hosts -m ping all -k
 ```
 
+Kemudian, masukkan password login ssh, yaitu `worker`
+
+KETERANGAN:
+- Parameter `-i` untuk mendeclare ansible inventory
+- Parameter `-m` untuk mendeclare module command
+- Parameter `-k` untuk menanyakan password login ssh
+- Parameter `all` untuk penanda ansible dijalankan pada semua host. `all` dapat diganti juga dengan nama host sesuai keinginan.
+
 NOTE:
 - Apabila ada error `Unreachable`, pada tiap worker perlu diinstall `openssh-server` dan aktifkan port 22 pada setiap worker.
 - Apabila ada error `Please add host's fingerprint ...`, silakan untuk cobe koneksi ssh manual terlebih dahulu untuk tiap worker dengan `ssh worker@IP` untuk menyimpan fingerprintnya pada machine utama.
 
-6.
+6. Kemudian, kita membuat playbook sederhana dengan nama `install-package.yaml` untuk menginstall `lynx` pada worker
+
+```bash
+- hosts: worker
+  tasks:
+    - name: Install Lynx
+      become: true
+      apt:
+        name: lynx
+        state: latest
+        update_cache: true    
+```
+
+Kemudian, jalankan perintah berikut ini untuk menjalankan playbook.
+
+```bash
+ansible-playbook -i hosts install-package.yaml -k
+```
+
+7. Terakhir, kita coba untuk membuat folder baru di kedua VM worker. File playbook untuk ini kita namakan `newfile.yaml`
+
+```bash
+- hosts: worker
+  tasks:
+    - name: Create new directory
+      command: mkdir -p newdir
+    - name: Create new yaml file
+      command: touch newfile.yaml
+```
+
+Kemudian, jalankan perintah berikut ini untuk menjalankan playbook.
+
+```bash
+ansible-playbook -i hosts newfile.yaml -k
+```
