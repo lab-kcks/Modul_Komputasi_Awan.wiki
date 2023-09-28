@@ -6,11 +6,17 @@ Di sini kita akan menggunakan 3 mesin, yaitu mesin Ubuntu utama dan 2 virtual ma
 
 ## Langkah-Langkah Provision
 
-1. Pertama, kita buat dua virtual machine dengan bantuan dari Virtual Machine Manager.
+### 1. Create Virtual Machine
+
+Pertama, kita buat dua virtual machine dengan bantuan dari Virtual Machine Manager.
+
+![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/images-1.png)
 
 NOTE: Untuk installasi KVM dan Virtual Machine Manager dapat dicari di internet ya.
 
-2. Pada Control Node kita install Ansible terlebih dahulu.
+### 2. Install Ansible on Control Node
+
+Pada Control Node (Ubuntu utama) kita install Ansible terlebih dahulu sesuai intruksi pada materi [Installasi.](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Installasi-Ansible).
 
 3. Kemudian, kita buat folder baru untuk testing, misalnya dibuat dengan nama `test-playbook`.
 
@@ -40,6 +46,8 @@ KETERANGAN:
 - Parameter `-k` untuk menanyakan password login ssh
 - Parameter `all` untuk penanda ansible dijalankan pada semua host. `all` dapat diganti juga dengan nama host sesuai keinginan.
 
+![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/images-2.png)
+
 NOTE:
 - Apabila ada error `Unreachable`, pada tiap worker perlu diinstall `openssh-server` dan aktifkan port 22 pada setiap worker.
 - Apabila ada error `Please add host's fingerprint ...`, silakan untuk cobe koneksi ssh manual terlebih dahulu untuk tiap worker dengan `ssh worker@IP` untuk menyimpan fingerprintnya pada machine utama.
@@ -63,6 +71,8 @@ Kemudian, jalankan perintah berikut ini untuk menjalankan playbook.
 ansible-playbook -i hosts install-package.yaml -k
 ```
 
+![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/images-3.png)
+
 7. Terakhir, kita coba untuk membuat folder baru di kedua VM worker. File playbook untuk ini kita namakan `newfile.yaml`
 
 ```bash
@@ -79,3 +89,5 @@ Kemudian, jalankan perintah berikut ini untuk menjalankan playbook.
 ```bash
 ansible-playbook -i hosts newfile.yaml -k
 ```
+
+![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/images-4.png)
