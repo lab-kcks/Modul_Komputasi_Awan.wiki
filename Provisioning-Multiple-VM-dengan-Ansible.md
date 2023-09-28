@@ -6,7 +6,7 @@ Di sini kita akan menggunakan 3 mesin, yaitu mesin Ubuntu utama dan 2 virtual ma
 
 ## Langkah-Langkah Provision
 
-### 1. Create Virtual Machine
+### 1. Membuat Virtual Machine
 
 Pertama, kita buat dua virtual machine dengan bantuan dari Virtual Machine Manager.
 
@@ -14,17 +14,21 @@ Pertama, kita buat dua virtual machine dengan bantuan dari Virtual Machine Manag
 
 NOTE: Untuk installasi KVM dan Virtual Machine Manager dapat dicari di internet ya.
 
-### 2. Install Ansible on Control Node
+### 2. Install Ansible di Control Node
 
 Pada Control Node (Ubuntu utama) kita install Ansible terlebih dahulu sesuai intruksi pada materi [Installasi.](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Installasi-Ansible).
 
-3. Kemudian, kita buat folder baru untuk testing, misalnya dibuat dengan nama `test-playbook`.
+### 3. Membuat New Directory
+
+Kemudian, kita buat folder baru untuk testing, misalnya dibuat dengan nama `test-playbook`.
 
 ```bash
 mkdir test-playbook
 ```
 
-4. Kemudian, masuk ke folder `test-playbook` dan buat file inventory ansible yang dinamakan `hosts` dan diisi dengan.
+### 4. Membuat Ansible Inventory
+
+Kemudian, masuk ke folder `test-playbook` dan buat file inventory ansible yang dinamakan `hosts` dan diisi dengan.
 
 ```bash
 [worker]
@@ -32,7 +36,9 @@ worker1 ansible_host=[IP VM 1] ansible_ssh_user=worker ansible_become_pass=worke
 worker2 ansible_host=[IP VM 2] ansible_ssh_user=worker ansible_become_pass=worker
 ```
 
-5. Kemudian, coba lakukan ping ke VM worker untuk mengetahui apakah ssh dapat terhubung atau tidak.
+### 5. Tes SSH di Worker
+
+Kemudian, coba lakukan ping ke VM worker untuk mengetahui apakah ssh dapat terhubung atau tidak.
 
 ```bash
 ansible -i ./hosts -m ping all -k
@@ -52,7 +58,9 @@ NOTE:
 - Apabila ada error `Unreachable`, pada tiap worker perlu diinstall `openssh-server` dan aktifkan port 22 pada setiap worker.
 - Apabila ada error `Please add host's fingerprint ...`, silakan untuk cobe koneksi ssh manual terlebih dahulu untuk tiap worker dengan `ssh worker@IP` untuk menyimpan fingerprintnya pada machine utama.
 
-6. Kemudian, kita membuat playbook sederhana dengan nama `install-package.yaml` untuk menginstall `lynx` pada worker
+### 6. Install Package di Worker
+
+Kemudian, kita membuat playbook sederhana dengan nama `install-package.yaml` untuk menginstall `lynx` pada worker
 
 ```bash
 - hosts: worker
@@ -73,7 +81,9 @@ ansible-playbook -i hosts install-package.yaml -k
 
 ![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/images-3.png)
 
-7. Terakhir, kita coba untuk membuat folder baru di kedua VM worker. File playbook untuk ini kita namakan `newfile.yaml`
+### 7. Buat Directory dan File Baru di Worker
+
+Terakhir, kita coba untuk membuat folder baru di kedua VM worker. File playbook untuk ini kita namakan `newfile.yaml`
 
 ```bash
 - hosts: worker
