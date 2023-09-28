@@ -18,10 +18,22 @@ NOTE: Untuk installasi KVM dan Virtual Machine Manager dapat dicari di internet 
 mkdir test-playbook
 ```
 
-4. Kemudian, masuk ke folder `test-playbook` dan buat file inventory ansible yang dinamakan `hosts.ini` dan diisi dengan.
+4. Kemudian, masuk ke folder `test-playbook` dan buat file inventory ansible yang dinamakan `hosts` dan diisi dengan.
 
 ```bash
 [worker]
-worker1 ansible_host=[IP VM 1] ...
-worker2 ansible_host=[IP VM 2] ...
+worker1 ansible_host=[IP VM 1] ansible_ssh_user=worker ansible_become_pass=worker
+worker2 ansible_host=[IP VM 2] ansible_ssh_user=worker ansible_become_pass=worker
 ```
+
+5. Kemudian, coba lakukan ping ke VM worker untuk mengetahui apakah ssh dapat terhubung atau tidak.
+
+```bash
+ansible -i ./hosts -m ping all -k
+```
+
+NOTE:
+- Apabila ada error `Unreachable`, pada tiap worker perlu diinstall `openssh-server` dan aktifkan port 22 pada setiap worker.
+- Apabila ada error `Please add host's fingerprint ...`, silakan untuk cobe koneksi ssh manual terlebih dahulu untuk tiap worker dengan `ssh worker@IP` untuk menyimpan fingerprintnya pada machine utama.
+
+6.
