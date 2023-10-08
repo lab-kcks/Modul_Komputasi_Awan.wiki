@@ -1,0 +1,1 @@
+Buatlah Dockerfile dengan base Image adalah `python:3.8` dan install dependensi `-no-cache-dir`. Atur direktori aplikasi di `/usr/src/app` serta definisikan port `5000`. Setelah itu, jalankan perintah `python ./app.py`.
