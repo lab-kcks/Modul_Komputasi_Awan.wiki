@@ -25,8 +25,8 @@ Modul 2
 
 Modul 3
 
-* [Virtual Machine vs Container]()
-* [Docker]()
+* [Virtual Machine vs Container](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/A.-Virtual-Machine-vs-Container)
+* [Docker](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/B.-Docker)
 * [Docker Image]()
 * [Docker Container]()
 * [Docker Volume]()
