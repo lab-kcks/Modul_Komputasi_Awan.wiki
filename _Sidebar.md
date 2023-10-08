@@ -27,13 +27,13 @@ Modul 3
 
 * [Virtual Machine vs Container](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/A.-Virtual-Machine-vs-Container)
 * [Docker](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/B.-Docker)
-* [Docker Image]()
-* [Docker Container]()
-* [Docker Volume]()
-* [Dockerfile]()
-* [Docker Compose]()
-* [Soal Latihan]()
-* [Referensi]()
+* [Docker Image](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/C.-Docker-Image)
+* [Docker Container](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/D.-Docker-Container)
+* [Docker Volume](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/E.-Docker-Volume)
+* [Dockerfile](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/F.-Dockerfile)
+* [Docker Compose](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/G.-Docker-Compose)
+* [Soal Latihan](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/H.-Latihan-Soal)
+* [Referensi](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Reference)
 
 Modul 4
 
