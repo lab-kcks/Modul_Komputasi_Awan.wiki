@@ -25,16 +25,14 @@ Modul 2
 
 Modul 3
 
-* [Dasar Teori]()
-* [Installasi]()
-* [Membuat Virtualisasi]()
-* [Konfigurasi Resource Virtual Machine]()
-* [Cara Bermain]()
-* [Konfigurasi Internet Pada Virtual Machine]()
-* [Sinkronisasi Folder]()
-* [Provisioning Aplikasi Pada Virtual Machine]()
+* [Virtual Machine vs Container]()
+* [Docker]()
+* [Docker Image]()
+* [Docker Container]()
+* [Docker Volume]()
+* [Dockerfile]()
+* [Docker Compose]()
 * [Soal Latihan]()
-* [Tugas]()
 * [Referensi]()
 
 Modul 4
