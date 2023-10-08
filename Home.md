@@ -16,6 +16,13 @@
     - Dasar Teori
     - Installasi
 - **Modul 3 - Docker**
+    - Virtual Machine vs Container
+    - Docker
+    - Docker Image
+    - Docker Container
+    - Docker Volume
+    - Dockerfile
+    - Docker Compose
 - **Modul 4 - Openstack**
 - **Modul 5 - Task Scheduling / Load Balancing**
 
