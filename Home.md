@@ -23,7 +23,7 @@
     - Docker Volume
     - Dockerfile
     - Docker Compose
-- **Modul 4 - Openstack**
+- **Modul 4 - Kubernetes**
 - **Modul 5 - Task Scheduling / Load Balancing**
 
 
