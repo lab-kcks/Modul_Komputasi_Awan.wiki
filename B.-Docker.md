@@ -2,15 +2,13 @@
 
 ### B.1 Apa itu Docker?
 
-Docker adalah platform *open source* untuk mengembangkan, mengirim, dan menjalankan aplikasi. Docker memungkinkan untuk memisahkan aplikasi dari infrastruktur menggunakan container sehingga dapat mengirimkan *software* lebih cepat. Container berfungsi sebagai lingkungan eksekusi terisolasi untuk menjalankan aplikasi, termasuk *source code*, *runtime*, dan *dependencies* yang diperlukan.
-
-Docker memungkinkan *developer* dapat membuat container portabel yang konsisten yang dapat berjalan di berbagai lingkungan komputasi, termasuk *local machine*, server cloud, atau lingkungan pengembangan dan produksi lainnya secara bersamaan. Docker membantu mengisolasi aplikasi dan *dependencies*, sehingga aplikasi dapat berjalan secara konsisten di seluruh lingkungan tanpa mengganggu sistem operasi host atau aplikasi lainnya.
+Docker merupakan layanan *open-source* yang dapat mengemas serta menjalan aplikasi dengan lingkungan yang terisolasi. Dengan mengisolasi aplikasi, memungkinkan *developer* untuk menjalankan banyak container pada waktu bersamaan. Untuk mengisolasi setiap aplikasi, di docker menggunakan container. Penggunaan container juga memungkinkan *developer* untuk menjalankan aplikasi di berbagai lingkungan.
 
 ### B.2 Arsitektur Docker
 
 ![docker-architecture](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/docker/images/docker-arsitektur.png)
 
-Docker menggunakan arsitektur *client-server*. Docker client menerima perintah dan mengirimkannya ke Docker daemon untuk menjalan perintah tersebut seperti *building*, *running*, dan *distributing* Docker container. Docker client dan daemon dapat berjalan pada sistem yang sama, atau Anda dapat menyambungkan Docker client ke remote Docker daemon. Docker client dan daemon berkomunikasi menggunakan REST API, melalui soket UNIX atau *network interface*. Docker client lainnya adalah Docker Compose, yang memungkinkan bekerja dengan aplikasi yang terdiri atas sekumpulan container.
+Docker menggunakan arsitektur *client-server*. Docker client bertugas menerima perintah pengguna dan mengirimkannya ke Docker daemon untuk menjalan perintah tersebut seperti *building*, *running*, dan *distributing* Docker container pengguna. Docker client dan daemon berjalan pada sistem yang sama, atau dapat menyambungkan Docker client dengan Docker daemon secara *remote*. Docker client dan daemon berkomunikasi menggunakan REST API, melalui soket UNIX atau *network interface*. Selain itu, juga terdapat Docker Compose yang memungkinkan bekerja dengan aplikasi yang terdiri atas sekumpulan container.
 
 **Docker Daemon**
 
@@ -18,7 +16,7 @@ Docker Daemon (`dockerd`) mendengarkan Docker API *requests* dan mengelola objek
 
 **Docker Client**
 
-Docker Client (`docker`) adalah interface pengguna untuk berinteraksi dengan Docker. Saat menggunakan perintah seperti `docker run`, klien mengirim perintah ini ke `dockerd`, yang menjalankannya. Perintah Docker menggunakan Docker API. Docker Client dapat berkomunikasi dengan lebih dari satu daemon.
+Docker Client (`docker`) merupakan interface pengguna untuk berinteraksi dengan Docker. Contohnya ketika pengguna memberikan input `docker run`, Docker client mengirim perintah ini ke `dockerd`, dan menjalankannya. Perintah Docker menggunakan Docker API. Docker Client dapat berkomunikasi dengan lebih dari satu daemon.
 
 **Docker Desktop**
 
@@ -26,7 +24,7 @@ Docker Desktop adalah aplikasi Docker yang dipasang pada Mac, Windows, atau Linu
 
 **Docker Registry**
 
-Docker Registry adalah tempat untuk menyimpan Docker Image. Dengan menggunakan Docker Registry, kita bisa menyimpan Image yang kita buat, dan bisa digunakan di Docker Daemon dimanapun selama bisa terkoneksi ke Docker Registry. 
+Docker Registry adalah tempat untuk menyimpan Docker Image. Dengan menggunakan Docker Registry, pengguna dapat menyimpan Image yang dibuat, dan dapat digunakan di Docker Daemon dimanapun selama terkoneksi ke Docker Registry. 
 
 Saat menggunakan perintah `docker pull` atau `docker run`, Docker melakukan pull image yang dibutuhkan dari registry yang dikonfigurasikan. Saat menggunakan perintah `docker push`, Docker melakukan push image ke registry yang telah dikonfigurasi. Berikut contoh-contoh Docker Registry:
 - [Docker Hub](https://hub.docker.com/) (default)
@@ -39,7 +37,7 @@ Saat menggunakan perintah `docker pull` atau `docker run`, Docker melakukan pull
 
 **Docker Objects**
 
-Dcoker Object merupakan komponen-komponen yang terdapat pada Docker. Docker Object dapat meliputi image, container, network, volume, dan objek lainnya.
+Docker Object merupakan komponen-komponen pada docker, seperti image, container, network, volume, plugin, dan lain-lain.
 
 ### B.3 Instalasi Docker
 
