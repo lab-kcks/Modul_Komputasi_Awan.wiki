@@ -1,4 +1,4 @@
-Dockerfile adalah sebuah file teks yang berisi serangkaian instruksi untuk membangun sebuah image Docker. Dockerfile digunakan untuk mendefinisikan bagaimana sebuah image Docker harus dibuat, konfigurasi kontainer, dan apa yang harus terdapat di dalam kontainer tersebut. Ketika Dockerfile dieksekusi dengan perintah **`docker build`**, Docker Engine akan membaca instruksi-instruksi dalam Dockerfile dan membangun image Docker yang sesuai.
+Docker dapat menghasilkan gambar secara otomatis dengan memproses instruksi yang terkandung dalam Dockerfile. Dockerfile adalah sebuah dokumen berbasis teks yang berisi serangkaian perintah yang mengarah pada pembuatan gambar Docker. Dalam Dockerfile, terdapat urutan langkah yang harus dijalankan oleh Docker Engine untuk menciptakan sebuah gambar yang dapat digunakan sebagai dasar untuk menjalankan kontainer. Dockerfile berfungsi sebagai panduan yang merincikan konfigurasi dan dependensi yang diperlukan untuk menjalankan aplikasi atau layanan dalam lingkungan kontainer.
 
 ### Perintah Dockerfile
 
@@ -6,15 +6,15 @@ Berikut beberapa perintah pada Dockerfile.
 
 | Perintah  | Keterangan |
 | --- | --- |
-| `FROM` | Untuk menentukan base image yang akan digunakan |
-| `COPY` | Untuk menyalin file atau folder dari host ke dalam image. |
-| `ADD` | Untuk menyalin file atau folder dari host ke dalam image, bisa juga digunakan untuk men-download file dari URL dan mengekstraknya ke dalam image. |
-| `RUN` | Untuk menjalankan perintah pada layer yang sedang dibangun dan membuat image baru. |
-| `CMD` | Untuk menentukan perintah default yang akan dijalankan saat container di-start. |
-| `ENTRYPOINT` | Untuk menentukan perintah yang akan dijalankan saat container di-start, dapat juga di-overwrite oleh perintah saat container di-run. |
-| `ENV` | Untuk menentukan environment variable di dalam container. |
-| `EXPOSE` | Untuk menentukan port yang akan di-expose dari container ke host. |
-| `VOLUME` | Untuk menentukan direktori yang akan di-mount sebagai volume di dalam container. |
+| `FROM` | Untuk menentukan base/parent image yang akan digunakan |
+| `COPY` | Untuk menyalin file atau folder ke dalam image |
+| `ADD` | Untuk menyalin file atau folder ke dalam image |
+| `RUN` | Untuk menjalankan perintah shell di dalam gambar selama proses build |
+| `CMD` | Untuk mendefinisikan perintah default saat menjalankan container |
+| `ENTRYPOINT` | Untuk mendefinisikan perintah yang akan dijalankan (perintah inti) |
+| `ENV` | Untuk mendefinisikan environment variable |
+| `EXPOSE` | Untuk mendefinisikan port yang akan di-expose dari container ke host |
+| `VOLUME` | Untuk mendefinisikan volume yang akan digunakan container |
 
 [Penjelasan lebih lanjut](https://docs.docker.com/engine/reference/builder/)
 
