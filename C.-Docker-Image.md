@@ -1,24 +1,25 @@
-Docker Image adalah *read-only template* yang berisi intruksi untuk membuat Docker Container. Image dapat dibuat sendiri menggunakan Dockerfile atau mengambil milik orang lain di Docker Hub atau bahkan memodifikasinya. Di dalam Docker Image berisi aplikasi dan *dependencies*. Sebelum menjalankan aplikasi di Docker, pastikan terlebih dahulu memiliki Docker Image aplikasi tersebut.
+Docker Image adalah *read-only template* yang berisi instruksi untuk membuat Docker Container. Image berisi intruksi untuk menjalankan aplikasi bersama dengan konfigurasi yang diperlukan. Image dapat mengambil milik orang lain di Docker Hub atau dapat dibuat sendiri menggunakan Dockerfile. Pastikan mempunyai Image aplikasi sebelum aplikasi tersebut dijalankan di Docker.
 
 ### Perintah Docker Image
 
-Berikut beberapa perintah pada Docker Image.
+Berikut beberapa perintah pada Docker Image untuk mengelola image.
 
 > Penggunaan: `docker image COMMAND`
 
 | Perintah  | Keterangan |
 | --- | --- |
-| `build` | Untuk membuat image dari Dockerfile |
-| `history` | Untuk melihat history image |
-| `import` | Untuk import image dari sebuah file |
-| `inspect` | Untuk melihat informasi detail dari satu atau lebih image |
-| `load` | Untuk memuat image dari sebuah arsip yang telah disimpan |
-| `ls` | Untuk melihat daftar image yang telah terunduh  |
+| `build` | Untuk membuat sebuah image dari sebuah Dockerfile |
+| `history` | Untuk melihat history sebuah image |
+| `import` | Untuk import image untuk membuat sebuah filesystem image |
+| `inspect` | Untuk melihat informasi detail dari satu atau beberapa image |
+| `load` | Untuk memuat image dari sebuah tar arsip atau STDIN |
+| `ls` | Untuk melihat daftar image |
 | `prune` | Untuk menghapus image yang tidak digunakan |
-| `pull` | Untuk mengunduh image dari Registry |
-| `push` | Untuk mengunggah image ke Regisry |
-| `rm` | Untuk menghapus satu atau lebih image |
-| `save` | Untuk menyimpan satu atau lebih image ke dalam sebuah arsip |
+| `pull` | Untuk mengunduh image dari registry |
+| `push` | Untuk mengunggah image ke regisry |
+| `rm` | Untuk menghapus satu atau beberapa image |
+| `save` | Untuk menyimpan satu atau lebih image ke dalam sebuah tar arsip |
+| `tag` | Untuk membuat sebuah tag TARGET_IMAGE yang merujuk ke SOURCE_CODE |
 
 Contoh:
 
