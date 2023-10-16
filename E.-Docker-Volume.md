@@ -39,10 +39,11 @@ Docker volume adalah sebuah mekanisme dalam Docker yang digunakan untuk menyimpa
 | Perintah | Keterangan |
 | --- | --- |
 | `create` | Untuk membuat sebuah volume |
-| `inspect` | Untuk menampilkan detail informasi satu atau lebih volume |
+| `inspect` | Untuk menampilkan detail informasi satu atau beberapa volume |
 | `ls` | Untuk melihat daftar volume |
 | `prune` | Untuk menghapus volume yang tidak digunakan |
-| `rm` | Untuk menghapus satu atau lebih volume |
+| `rm` | Untuk menghapus satu atau beberapa volume |
+| `update` | Untuk melakukan update volume |
 
 Contoh:
 
