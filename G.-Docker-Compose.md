@@ -1,4 +1,4 @@
-Docker Compose merupakan sebuah alat yang digunakan untuk mendefinisikan dan menjalankan aplikasi Docker multi-container menggunakan file konfigurasi YAML. Dengan Docker Compose kita dapat menentukan Docker Image untuk setiap Docker Container, mengatur konfigurasi jaringan, menentukan volume yang dibutuhkan, dan konfigurasi lainnya. Docker Compose berjalan di semua lingkungan; *production*, *staging*, *development*, *pengujian*, serta *CI workflows*. Docker Compose juga memiliki perintah untuk mengelola seluruh siklus hidup aplikasi:
+Docker Compose merupakan tool yang digunkan untuk mendefinisikan dan menjalankan aplikasi yang terdiri dari beberapa container secara sekaligus menggunakan file YAML. Docker Compose mempermudah dalam mengelola aplikasi yang terdiri dari berbagai layanan yang harus berinteraksi satu sama lain. Docker Compose berjalan di semua lingkungan; *production*, *staging*, *development*, *pengujian*, serta *CI workflows*. Docker Compose juga memiliki perintah untuk mengelola seluruh siklus hidup aplikasi:
 
 - Start, stop, dan rebuild service.
 - Melihat status layanan yang sedang berjalan.
