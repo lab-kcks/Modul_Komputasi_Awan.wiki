@@ -1,28 +1,28 @@
-Docker Container adalah instance image yang dijalankan. Container berisi aplikasi dan dependensinya, dimana setiap container terisolasi dengan host maupun container lainnya. Container dapat berjalan pada berbagai *environment* meskipun memiliki perbedaan infrastruktur dan konfigurasinya. Anda dapat membuat, menjalankan, menghentikan, memindahkan, atau menghapus kontainer menggunakan Docker API atau CLI. Selain itu, juga dapat menyambungkan container ke asdsatu atau beberapa jaringan, melampirkan penyimpanan ke container tersebut. Docker Contaoner mempermudah dalam mengelola dan menjalankan aplikasi lintas *environment* tanpa harus mengkhawatirkan masalah konfigurasi dan dependensinya.
+Docker Container adalah instance image yang dijalankan. Container berisi aplikasi dan dependensinya. dimana setiap container terisolasi dengan host maupun container lainnya. Setiap container berjalan dalam lingkungan yang terisolasi dengan container lainnya dan dari host sistem operasi. Container berbagi dengan kernel host, yang membuat mereka sangat efisien dalam penggunaan sumber daya dan cepat dalam menjalankannya. Container Docker juga memiliki tingkat portabilitas yang tinggi, memungkinkan pengguna untuk membuat container dalam lingkungan pengembangan dan dengan mudah menjalankannya dalam lingkungan produksi dengan cara yang konsisten.
 
 ### Perintah Docker Container
 
-Berikut beberapa perintah pada Docker Container.
+Berikut beberapa perintah pada Docker Container untuk mengelola container.
 
 > Penggunaan: `docker container COMMAND`
 
 | Perintah | Keterangan |
 | --- | --- |
-| `attach` | Untuk masuk pada terminal container sehingga dapat menjalan perintah pada container yang sedang aktif |
+| `attach` | Untuk masuk pada terminal container yang sedang berjalan |
 | `commit` | Untuk membuat image baru dari perubahan sebuah container |
 | `cp` | Untuk menyalin file/folder antara file sistem host dan file sistem container |
 | `create` | Untuk membuat container baru |
 | `diff` | Untuk memeriksa perubahan pada file atau direktori di file sistem container |
 | `exec` | Untuk menjalankan perintah dalam container yang sedang berjalan |
-| `export` | Untuk mengekspor container sebagai arsip tar |
+| `export` | Untuk mengekspor container file sebagai arsip tar |
 | `inspect` | Untuk menampilkan informasi detail pada satu atau beberapa container |
-| `kill` | Untuk menghentikan satu atau lebih kontainer yang sedang berjalan secara paksa |
+| `kill` | Untuk menghentikan satu atau beberapa kontainer yang sedang berjalan secara paksa |
 | `logs` | Untuk mengambil log dari sebuah container |
 | `ls` | Untuk melihat daftar container yang sedang berjalan |
-| `pause` | Untuk menghentikan sementara semua proses pada satu container atau lebih |
-| `port` | Untuk melihat pemetaan port atau pemetaan spesifik pada container |
+| `pause` | Untuk menghentikan sementara semua proses pada satu atau beberapa container |
+| `port` | Untuk melihat daftar pemetaan port atau pemetaan spesifik pada container |
 | `prune` | Untuk menghapus semua container yang tidak berjalan |
-| `rename` | Untuk mengganti nama container |
+| `rename` | Untuk mengubah nama container |
 | `restart` | Untuk memulai ulang satu atau beberapa container |
 | `rm` | Untuk menghapus satu atau beberapa container |
 | `run` | Untuk membuat dan menjalankan container baru dari sebuah image |
@@ -30,9 +30,9 @@ Berikut beberapa perintah pada Docker Container.
 | `stats` | Untuk menampilkan informasi statistik penggunaan sumber daya container |
 | `stop` | Untuk menghentikan satu atau beberapa container yang sedang berjalan |
 | `top` | Untuk menampilkan proses yang sedang berjalan dari sebuah container |
-| `unpause` | Untuk meneruskan proses pada satu container atau lebih yang telah dijeda |
+| `unpause` | Untuk meneruskan proses pada satu atau beberapa container yang sebelumnya dihentikan sementara |
 | `update` | Untuk memperbarui konfigurasi satu atau beberapa container |
-| `wait` | Untuk menunggu container selesai menjalankan sebuah perintah sebelum melanjutkannya |
+| `wait` | untuk menunggu sampai suatu kontainer selesai berjalan dan kemudian mengembalikan kode keluaran (exit code) dari kontainer tersebut |
 
 Contoh:
 
