@@ -21,4 +21,3 @@ Layaknya komputer fisik, virtual machine terdapat memory dan core cpu. Pada Vagr
           vb.cpus = 2 
    end
    ```
-4. Untuk storage tidak dapat diatur oleh vagrant. Mungkin bisa diatur melalui Hypervisor yang digunakan.
