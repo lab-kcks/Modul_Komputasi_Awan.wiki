@@ -1,7 +1,7 @@
 [Home](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki)
 
 Modul 1
-
+* [Prerequisite](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Prerequisite)
 * [Dasar Teori](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Dasar-Teori)
 * [Installasi](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Installasi)
 * [Membuat Virtualisasi](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Membuat-Virtualisasi)
