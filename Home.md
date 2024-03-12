@@ -24,7 +24,7 @@
     - Dockerfile
     - Docker Compose
 - **Modul 4 - Kubernetes**
-- **Modul 5 - Load Balancing dan Coudsim**
+- **Modul 5 - Load Balancing dan Cloudsim**
     - Load Balancing
     - Setup Load Balancer
     - Cloudsim
