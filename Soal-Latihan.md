@@ -1,2 +1,2 @@
-1. Buat vagrant virtualbox dan install nginx. Nginx dapat diakses pada port 9000 host.
-2. Buat vagrant virtualbox dan lakukan provisioning install Flask Web Framework
+1. Buatlah Vagrant menggunakan Virtualbox sebagai provider, lalu lakukan instalasi Nginx. Pastikan Nginx dapat diakses melalui port 9000 pada host!
+2. Buatlah Vagrant menggunakan Virtualbox sebagai provider, dan lakukan proses provisioning untuk menginstal Flask Web Framework!
