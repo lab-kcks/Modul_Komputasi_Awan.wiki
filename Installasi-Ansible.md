@@ -80,6 +80,6 @@ ansible --version
 
 Installasi untuk WSL dapat mengikuti langkah-langkah pada dokumentasi [berikut.](https://docs.ansible.com/ansible/latest/os_guide/windows_faq.html#windows-faq-ansible)
 
-### 3. Cara Installasi untuk MacOS
+### 4. Cara Installasi untuk MacOS
 
 Instalasi untuk MacOS dapat mengikuti langkah-langkah pada dokumentasi [berikut.](https://docs.ansible.com/ansible/2.9/installation_guide/intro_installation.html#installing-ansible-on-macos)
