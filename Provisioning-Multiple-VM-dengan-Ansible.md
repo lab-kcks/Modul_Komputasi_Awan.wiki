@@ -8,13 +8,15 @@ Di sini kita akan menggunakan 3 mesin, yaitu mesin Ubuntu utama dan 2 virtual ma
 
 ### 1. Membuat Virtual Machine
 
-Pertama, kita install terlebih dahulu VMM dan KVM dengan melihat instalasi berikut:[Installasi.VMM dan KVM](https://phoenixnap.com/kb/ubuntu-install-kvm). 
+Pertama, kita install terlebih dahulu VMM dan KVM dengan melihat instalasi berikut:[Installasi VMM dan KVM](https://phoenixnap.com/kb/ubuntu-install-kvm). 
 
 Kedua, kita buat dua virtual machine dengan bantuan dari Virtual Machine Manager.
 
 ![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/images-1.png)
 
-NOTE: Untuk installasi virtual machine-nya seperti instalasi VM pada Virtualbox (Oracle atau VMWare).
+NOTE: 
+- Untuk installasi virtual machine-nya seperti instalasi VM pada Virtualbox (Oracle atau VMWare).
+- Pastikan `username` dan `password` user yang dibuat di kedua vm merupakan `kredensial` yang `sama`, karena akan berpengaruh pada proses SSH. Contoh: VM1 dan VM2 sama-sama memiliki user `worker` dengan password `worker`
 
 ### 2. Install Ansible di Control Node
 
@@ -59,7 +61,7 @@ KETERANGAN:
 ![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/images-2.png)
 
 NOTE:
-- Apabila ada error `Unreachable`, pada tiap worker perlu diinstall `openssh-server` dan aktifkan port 22 pada setiap worker. Instalasi dapat dilihat di sini [Installasi OpenSSH.Ubuntu](https://ubuntu.com/server/docs/service-openssh) dan [Installasi OpenSSH.Kali](https://www.kali.org/tools/openssh/).
+- Apabila ada error `Unreachable`, pada tiap worker perlu diinstall `openssh-server` dan aktifkan port 22 pada setiap worker. Instalasi dapat dilihat di sini [Installasi OpenSSH Ubuntu](https://ubuntu.com/server/docs/service-openssh) dan [Installasi OpenSSH Kali](https://www.kali.org/tools/openssh/).
 - Apabila ada error `Please add host's fingerprint ...`, silakan untuk cobe koneksi ssh manual terlebih dahulu untuk tiap worker dengan `ssh worker@IP` untuk menyimpan fingerprintnya pada machine utama.
 
 ### 6. Install Package di Worker
