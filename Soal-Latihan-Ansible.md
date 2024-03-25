@@ -1,1 +1,1 @@
-1. Lakukanlah provision Vagrant menggunakan Ansible Playbook dengan menginstall Nginx, PHP 7.4, Composer, mySQL, dan Git.
+1. Lakukanlah provision Vagrant menggunakan Ansible Playbook dengan menginstall Nginx, PHP 7.4, Composer, MySQL, dan Git.
