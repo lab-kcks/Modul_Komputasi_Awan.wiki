@@ -16,7 +16,7 @@ Kedua, kita buat dua virtual machine dengan bantuan dari Virtual Machine Manager
 
 NOTE: 
 - Untuk installasi virtual machine-nya seperti instalasi VM pada Virtualbox (Oracle atau VMWare).
-- Pastikan `username` dan `password` user yang dibuat di kedua vm merupakan `kredensial` yang `sama`, karena akan berpengaruh pada proses SSH. Contoh: VM1 dan VM2 sama-sama memiliki user `worker` dengan password `worker`
+- Pastikan `username` dan `password` user yang dibuat di kedua vm merupakan `kredensial` yang `sama` karena akan berpengaruh pada proses SSH. Contoh: VM1 dan VM2 sama-sama memiliki user `worker` dengan password `worker`
 
 ### 2. Install Ansible di Control Node
 
