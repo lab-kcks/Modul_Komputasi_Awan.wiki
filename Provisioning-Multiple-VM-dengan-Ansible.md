@@ -59,7 +59,7 @@ KETERANGAN:
 ![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/images-2.png)
 
 NOTE:
-- Apabila ada error `Unreachable`, pada tiap worker perlu diinstall `openssh-server` dan aktifkan port 22 pada setiap worker. Instalasi dapat dilihat di sini [Installasi.Ubuntu](https://ubuntu.com/server/docs/service-openssh) dan [Installasi.Kali](https://www.kali.org/tools/openssh/).
+- Apabila ada error `Unreachable`, pada tiap worker perlu diinstall `openssh-server` dan aktifkan port 22 pada setiap worker. Instalasi dapat dilihat di sini [Installasi OpenSSH.Ubuntu](https://ubuntu.com/server/docs/service-openssh) dan [Installasi OpenSSH.Kali](https://www.kali.org/tools/openssh/).
 - Apabila ada error `Please add host's fingerprint ...`, silakan untuk cobe koneksi ssh manual terlebih dahulu untuk tiap worker dengan `ssh worker@IP` untuk menyimpan fingerprintnya pada machine utama.
 
 ### 6. Install Package di Worker
