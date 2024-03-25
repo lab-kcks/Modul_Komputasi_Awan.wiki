@@ -8,17 +8,19 @@ Di sini kita akan menggunakan 3 mesin, yaitu mesin Ubuntu utama dan 2 virtual ma
 
 ### 1. Membuat Virtual Machine
 
-Pertama, kita buat dua virtual machine dengan bantuan dari Virtual Machine Manager.
+Pertama, kita install terlebih dahulu VMM dan KVM dengan melihat instalasi berikut:[Installasi.VMM dan KVM](https://phoenixnap.com/kb/ubuntu-install-kvm). 
+
+Kedua, kita buat dua virtual machine dengan bantuan dari Virtual Machine Manager.
 
 ![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/images-1.png)
 
-NOTE: Untuk installasi KVM dan Virtual Machine Manager dapat dicari di internet ya.
+NOTE: Untuk installasi virtual machine-nya seperti instalasi VM pada Virtualbox (Oracle atau VMWare).
 
 ### 2. Install Ansible di Control Node
 
-Pada Control Node (Ubuntu utama) kita install Ansible terlebih dahulu sesuai intruksi pada materi [Installasi.](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Installasi-Ansible).
+Pada Control Node (Ubuntu utama) kita install Ansible terlebih dahulu sesuai intruksi pada materi sebelumnya. Lakukan juga install Ansible pada 2 virtual machine yang sudah dibuat. [Installasi.](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Installasi-Ansible).
 
-### 3. Membuat New Directory
+### 3. Membuat New Directory 
 
 Kemudian, kita buat folder baru untuk testing, misalnya dibuat dengan nama `test-playbook`.
 
@@ -28,13 +30,15 @@ mkdir test-playbook
 
 ### 4. Membuat Ansible Inventory
 
-Kemudian, masuk ke folder `test-playbook` dan buat file inventory ansible yang dinamakan `hosts` dan diisi dengan.
+Kemudian, masuk ke folder `test-playbook` dan buat file inventory ansible yang dinamakan `hosts` dan diisi dengan. 
 
 ```bash
 [worker]
 worker1 ansible_host=[IP VM 1] ansible_ssh_user=worker ansible_become_pass=worker
 worker2 ansible_host=[IP VM 2] ansible_ssh_user=worker ansible_become_pass=worker
 ```
+Note: IP Config VM 1 dan 2 bisa melihat GUI pada Virtual Machine Manager (VMM) seperti foto dibawah ini:
+![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/image-5.jpg)
 
 ### 5. Tes SSH di Worker
 
@@ -55,7 +59,7 @@ KETERANGAN:
 ![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/images-2.png)
 
 NOTE:
-- Apabila ada error `Unreachable`, pada tiap worker perlu diinstall `openssh-server` dan aktifkan port 22 pada setiap worker.
+- Apabila ada error `Unreachable`, pada tiap worker perlu diinstall `openssh-server` dan aktifkan port 22 pada setiap worker. Instalasi dapat dilihat di sini [Installasi.Ubuntu](https://ubuntu.com/server/docs/service-openssh) dan [Installasi.Kali](https://www.kali.org/tools/openssh/).
 - Apabila ada error `Please add host's fingerprint ...`, silakan untuk cobe koneksi ssh manual terlebih dahulu untuk tiap worker dengan `ssh worker@IP` untuk menyimpan fingerprintnya pada machine utama.
 
 ### 6. Install Package di Worker
@@ -100,4 +104,4 @@ Kemudian, jalankan perintah berikut ini untuk menjalankan playbook.
 ansible-playbook -i hosts newfile.yaml -k
 ```
 
-![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/images-4.png)
+![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/images-6.jpg)
