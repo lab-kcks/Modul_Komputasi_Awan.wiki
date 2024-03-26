@@ -6,6 +6,7 @@ Di sini kita akan menggunakan 3 mesin, yaitu mesin Ubuntu utama dan 2 virtual ma
 
 ## Langkah-Langkah Provision
 
+## Upload ISO Manual
 ### 1. Membuat Virtual Machine
 
 Pertama, kita install terlebih dahulu VMM dan KVM dengan melihat instalasi berikut:[Installasi VMM dan KVM](https://phoenixnap.com/kb/ubuntu-install-kvm). 
