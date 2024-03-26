@@ -36,9 +36,16 @@ mkdir test-playbook
 Kemudian, masuk ke folder `test-playbook` dan buat file inventory ansible yang dinamakan `hosts` dan diisi dengan. 
 
 ```bash
-[worker]
-worker1 ansible_host=[IP VM 1] ansible_ssh_user=worker ansible_become_pass=worker
-worker2 ansible_host=[IP VM 2] ansible_ssh_user=worker ansible_become_pass=worker
+...
+
+all:
+    vars:
+         ansible_user: vagrant
+
+hosts:
+      worker:   
+             ansible_host: 192.168.121.219
+             ansible_ssh_private_key_file: /home/ilhanahmads/tka/.vagrant/machines/default/libvirt/private_key
 ```
 Note: IP Config VM 1 dan 2 bisa melihat GUI pada Virtual Machine Manager (VMM) seperti foto dibawah ini:
 ![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/image-5.jpg)
