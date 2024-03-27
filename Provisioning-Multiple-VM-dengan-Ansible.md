@@ -55,7 +55,7 @@ Jika seperti gambar diatas berarti udah berhasil. Maka di VMM nya akan otomatis 
 
 ![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/image-8.png)
 
-Untuk Step selanjutnya akan sama seperti ISO manual untuk yang di step [Test SSH Worker.](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Provisioning-Multiple-VM-dengan-Ansible)
+Untuk Step selanjutnya akan sama seperti ISO manual untuk yang di step [5. Test SSH Worker.](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Provisioning-Multiple-VM-dengan-Ansible)
 
 ## Provision With ISO Manual
 ### 1. Membuat Virtual Machine
@@ -98,7 +98,9 @@ hosts:
              ansible_host: 192.168.121.219
              ansible_ssh_private_key_file: /home/ilhanahmads/tka/.vagrant/machines/default/libvirt/private_key
 ```
-Note: IP Config VM 1 dan 2 bisa melihat GUI pada Virtual Machine Manager (VMM) seperti foto dibawah ini:
+Note: 
+- Path file private_key sesuaikan dengan device masing-masing
+- IP Config VM 1 dan 2 bisa melihat GUI pada Virtual Machine Manager (VMM) seperti foto dibawah ini:
 ![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/image-5.jpg)
 
 ### 5. Tes SSH di Worker
@@ -166,3 +168,5 @@ ansible-playbook -i hosts newfile.yaml -k
 ```
 
 ![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/images-6.jpg)
+
+Untuk Video Lengkapnya kalian bisa mengakses link berikut: [Video ](https://drive.google.com/file/d/1XILiegWyqj9l6aeQXqev9wQQpsWlD8vw/view?usp=sharing)
