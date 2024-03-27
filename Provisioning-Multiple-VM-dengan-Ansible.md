@@ -6,7 +6,58 @@ Di sini kita akan menggunakan 3 mesin, yaitu mesin Ubuntu utama dan 2 virtual ma
 
 ## Langkah-Langkah Provision
 
-## Upload ISO Manual
+## Provision With Vagrant
+### 1. Setup Vagrantfile
+Pertama, Kalian buat direktori baru misal "test-vagrant-ansible", didalam direktori tersebut sama seperti modul sebelumnya untuk setup vagrant seperti biasa. Tetapi isi dari Vagrantfile nya contohnya seperti ini:
+```bash
+Vagrant.configure("2") do |config|
+  config.vm.box = "generic/ubuntu2004"
+
+  config.vm.provider "virtualbox" do |vb|
+    vb.memory = "2048"
+    vb.cpus = "2"
+  end
+
+  config.vm.provision "ansible" do |ansible|
+    ansible.playbook = "playbook.yaml"
+  end
+
+end
+```
+NOTE:
+- Pastikan Vagrant Boxes yang digunakan memiliki support provider "Libvirt", karena VMM hanya suppport provider Libvirt saja. Kalian bisa lihat di link: [Vagrant Boxes](https://app.vagrantup.com/boxes/search?page=1&provider=libvirt)
+
+2. Kemudian kalian buat file ansible di dalam direktori "playbook.yaml" Dengan isinya bisa disesuiakan dengan kebutuha. Contohnya seperti dibawah ini:
+```bash
+---
+- hosts: all
+  tasks:
+    - name: Install Nginx to VM
+      become: true
+      apt:
+        name: nginx
+        state: latest
+        update_cache: true
+```
+
+3. Setelah itu, kalian vagrant up terlebih dahulu.
+```bash
+vagrant up --provider=libvirt 
+```
+
+4. Kemudian jika ada perubahan di playbook.yaml ataupun di Vagrantfile kalian perlu reload vagrant nya.
+```bash
+vagrant reload --provision
+```
+![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/image-7.jpeg)
+
+Jika seperti gambar diatas berarti udah berhasil. Maka di VMM nya akan otomatis running seperti dibawah ini:
+
+![](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/ansible/images/image-8.png)
+
+Untuk Step selanjutnya akan sama seperti ISO manual untuk yang di step [Test SSH Worker.](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Provisioning-Multiple-VM-dengan-Ansible)
+
+## Provision With ISO Manual
 ### 1. Membuat Virtual Machine
 
 Pertama, kita install terlebih dahulu VMM dan KVM dengan melihat instalasi berikut:[Installasi VMM dan KVM](https://phoenixnap.com/kb/ubuntu-install-kvm). 
