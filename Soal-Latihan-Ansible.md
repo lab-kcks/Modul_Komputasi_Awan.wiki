@@ -1,2 +1,2 @@
-1. Lakukanlah provision Vagrant menggunakan Ansible Playbook dengan menginstall Nginx, PHP 7.4, Composer, MySQL, dan Git.
+1. Lakukanlah provision Vagrant menggunakan Ansible Playbook dengan menginstall Nginx, PHP 7.4, Composer, MySQL, dan Git! (cukup 1 VM dengan konfigurasi bebas)
 2. Lakukanlah provision pada 2 VM dengan OS Ubuntu Focal Fossa menggunakan Ansible Playbook dan KVM + Virtual Machine Manager dengan menginstall Apache2 dan Bind9 (Note: Seluruh provisioning dan konfigurasi untuk semua vm disatukan pada satu Ansible Playbook)
