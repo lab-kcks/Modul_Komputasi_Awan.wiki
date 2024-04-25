@@ -1,10 +1,10 @@
 ![docker-logo](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/docker/images/docker-logo.png)
 
-### B.1 Apa itu Docker?
+### C.1 Apa itu Docker?
 
 Docker merupakan layanan *open-source* yang dapat mengemas serta menjalan aplikasi dengan lingkungan yang terisolasi. Dengan mengisolasi aplikasi, memungkinkan *developer* untuk menjalankan banyak container pada waktu bersamaan. Untuk mengisolasi setiap aplikasi, di docker menggunakan container. Penggunaan container juga memungkinkan *developer* untuk menjalankan aplikasi di berbagai lingkungan.
 
-### B.2 Arsitektur Docker
+### C.2 Arsitektur Docker
 
 ![docker-architecture](https://raw.githubusercontent.com/lab-kcks/Modul_Komputasi_Awan/main/docker/images/docker-arsitektur.png)
 
