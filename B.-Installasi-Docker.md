@@ -1,4 +1,3 @@
-## B. Instalasi Docker
 
 **Docker Desktop (Windows, Mac, Linux)**
 1. Download [docker desktop](https://www.docker.com/products/docker-desktop/).
