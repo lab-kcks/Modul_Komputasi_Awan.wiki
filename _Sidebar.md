@@ -26,7 +26,7 @@ Modul 2
 Modul 3
 
 * [Virtual Machine vs Container](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/A.-Virtual-Machine-vs-Container)
-* [Docker](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/B.-Installasi Docker)
+* [Instalasi Docker](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/B.-Instalasi Docker)
 * [Docker](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/C.-Docker)
 * [Docker Image](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/D.-Docker-Image)
 * [Docker Container](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/E.-Docker-Container)
