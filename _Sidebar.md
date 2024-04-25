@@ -26,13 +26,14 @@ Modul 2
 Modul 3
 
 * [Virtual Machine vs Container](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/A.-Virtual-Machine-vs-Container)
-* [Docker](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/B.-Docker)
-* [Docker Image](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/C.-Docker-Image)
-* [Docker Container](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/D.-Docker-Container)
-* [Docker Volume](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/E.-Docker-Volume)
-* [Dockerfile](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/F.-Dockerfile)
-* [Docker Compose](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/G.-Docker-Compose)
-* [Soal Latihan](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/H.-Latihan-Soal)
+* [Docker](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/B.-Installasi Docker)
+* [Docker](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/C.-Docker)
+* [Docker Image](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/D.-Docker-Image)
+* [Docker Container](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/E.-Docker-Container)
+* [Docker Volume](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/F.-Docker-Volume)
+* [Dockerfile](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/G.-Dockerfile)
+* [Docker Compose](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/H.-Docker-Compose)
+* [Soal Latihan](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/I.-Latihan-Soal)
 * [Referensi](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Reference)
 
 Modul 4
