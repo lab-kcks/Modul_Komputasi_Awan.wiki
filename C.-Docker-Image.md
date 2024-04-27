@@ -35,6 +35,7 @@ docker image pull [imageName]:[tag]
 docker pull [imageName]:[tag] 
 docker pull httpd
 ```
+![docker image ls](https://github.com/lab-kcks/Modul_Komputasi_Awan/blob/main/docker/images/Docker%20Image.png)
 
 ![docker search httpd](https://github.com/lab-kcks/Modul_Komputasi_Awan/raw/main/docker/images/docker-search-httpd.png)
 
