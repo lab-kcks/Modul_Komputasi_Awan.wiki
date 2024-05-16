@@ -1,0 +1,2 @@
+1. Lakukan deploy aplikasi Apache2 dan set agar bisa di akses via port 30420.
+2. Tunjukkan seluruh pods, deployment, dan juga service yang berjalan. Hapus yang berhubungan dengan deploy apache di soal nomor 1.
