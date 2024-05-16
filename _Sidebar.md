@@ -39,3 +39,7 @@ Modul 3
 Modul 4
 
 * [Kubernetes](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Kubernetes)
+* [Setup Kubernetes](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Setup-Kubernetes)
+* [Main Component Kubernetes](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Main-Component-Kubernetes)
+* [Contoh Project](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Contoh-Project)
+* [Soal Latihan](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Soal-Latihan-Kubernetes)
