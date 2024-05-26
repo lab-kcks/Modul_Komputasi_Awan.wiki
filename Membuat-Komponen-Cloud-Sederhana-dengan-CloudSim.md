@@ -197,7 +197,7 @@ broker.submitCloudletList(cloudletList);
 ```
 Output di bawah ini menggambarkan bahwa program telah berhasil membuat enam mesin virtual (VM) dan menjelaskan VM mana dengan menyertakan ID-nya yang dikirimkan ke Pusat Data mana pada host tertentu dengan bantuan broker Pusat Data.
 
-Langkah 6: Bind cloudlet ke Mesin Virtual.
+## Langkah 6: Bind cloudlet ke Mesin Virtual.
 Penting untuk diingat untuk mengikat (bind) cloudlet ke VM untuk memastikan cloudlet dikirimkan ke VM tertentu seperti yang terlihat di bawah.
 ```
 //bind the cloudlets to the vms. This way, the broker
@@ -206,6 +206,7 @@ broker.bindCloudletToVm(cloudlet1.getCloudletId(),vm1.getId());
 broker.bindCloudletToVm(cloudlet2.getCloudletId(),vm2.getId());
 ```
 Output di bawah ini menunjukkan cloudlet dikirim ke VM untuk dieksekusi dan menjelaskan cloudlet mana dengan menyertakan ID-nya yang dikirimkan ke mesin virtual mana.
+
 ![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/88020005/35c708bc-da49-433d-802a-24822adcbdc9)
 
 ## Langkah 7: Menjalankan/menghentikan simulasi & membuat daftar baru cloudlet yang dikirimkan ke VM 
@@ -222,4 +223,5 @@ CloudSim.stopSimulation();
 printCloudletList(newList);
 ```
 Output di bawah ini menunjukkan VM dimusnahkan setelah eksekusi tugas selesai dan broker dimatikan yang menunjukkan akhir simulasi.
+
 ![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/88020005/fb06891c-dcb4-4f11-a0a1-386ddb6c999e)
