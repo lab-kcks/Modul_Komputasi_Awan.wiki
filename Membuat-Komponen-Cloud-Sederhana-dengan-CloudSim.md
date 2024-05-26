@@ -21,6 +21,8 @@ algoritma yang diusulkan, parameter yang berbeda akan dipertimbangkan untuk ini 
 
 Berikut langkah-langkah yang diperlukan untuk membuat komponen tersebut beserta cuplikan kodenya dalam bahasa Java:
 
+> Contoh di bawah menggunakan file CloudSimExample4.java
+
 ## Langkah 1: Menginisialisasi Paket & Perpustakaan CloudSim
 Langkah ini dibuat dalam metode `main()` yang menunjukkan di mana eksekusi 
 simulasi dimulai. Pertama, jumlah pengguna ditetapkan. Angka ini menunjukkan pengguna saat ini 
