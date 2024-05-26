@@ -117,8 +117,8 @@ return datacenter;
 }
 ```
 
-## Langkah 3: Membuat Broker Pusat Data 
-Broker bertindak sebagai broker perantara antara pengguna cloud dan Penyedia Layanan Cloud (CSP). Bertanggung jawab untuk mengarahkan permintaan pengguna ke Pusat Data yang paling tepat.
+## Langkah 3: Membuat Data Center Broker 
+Broker bertindak sebagai broker perantara antara pengguna cloud dan Cloud Service Provider (CSP). Bertanggung jawab untuk mengarahkan permintaan pengguna ke Data Center yang paling tepat.
 ```
 private static DatacenterBroker createBroker(){
 
@@ -132,13 +132,13 @@ private static DatacenterBroker createBroker(){
 	return broker;
 	}
 ```
-Output di bawah ini menunjukkan bahwa percobaan simulasi telah dimulai dengan versi CloudSim, Pusat Data telah dimulai bersama dengan brokernya dan akhirnya entitas yang diperlukan seperti VM dan cloudlet telah dimulai dan siap untuk dibuat.
+Output di bawah ini menunjukkan bahwa percobaan simulasi telah dimulai dengan versi CloudSim, Data Center telah dimulai bersama dengan brokernya dan akhirnya entitas yang diperlukan seperti VM dan cloudlet telah dimulai dan siap untuk dibuat.
 
 ### Output langkah 1-3
 ![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/88020005/e148a4b9-8298-4c33-bf7a-6ee47be8d945)
 
-## Langkah 4: Membuat Mesin Virtual 
-Mesin Virtual bertindak sebagai sumber daya yang harus digunakan secara efisien dalam simulasi. Pertama, daftar untuk menyimpan Mesin Virtual dibuat, kemudian karakteristik dimulai dan akhirnya daftar tersebut diserahkan ke broker.
+## Langkah 4: Membuat Virtual Machine 
+Virtual Machine bertindak sebagai sumber daya yang harus digunakan secara efisien dalam simulasi. Pertama, daftar untuk menyimpan Virtual Machine dibuat, kemudian karakteristik dimulai dan akhirnya daftar tersebut diserahkan ke broker.
 ```
 //Fourth step: Create one virtual machine
 vmlist = new ArrayList<Vm>();
@@ -165,7 +165,7 @@ vmlist.add(vm2);
 //submit vm list to the broker
 broker.submitVmList(vmlist);
 ```
-Output di bawah ini menggambarkan bahwa program telah berhasil membuat enam mesin virtual (VM) dan menjelaskan VM mana dengan menyertakan ID-nya yang dikirimkan ke Pusat Data mana pada host tertentu dengan bantuan broker Pusat Data.
+Output di bawah ini menggambarkan bahwa program telah berhasil membuat dua virtual machine (VM) dan menjelaskan VM mana dengan menyertakan ID-nya yang dikirimkan ke Data Center mana pada host tertentu dengan bantuan broker Data Center.
 
 ![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/88020005/bf1c0e44-5314-466b-aab1-bdb026cdddd0)
 
@@ -196,9 +196,8 @@ cloudletList.add(cloudlet2);
 //submit cloudlet list to the broker
 broker.submitCloudletList(cloudletList);
 ```
-Output di bawah ini menggambarkan bahwa program telah berhasil membuat enam mesin virtual (VM) dan menjelaskan VM mana dengan menyertakan ID-nya yang dikirimkan ke Pusat Data mana pada host tertentu dengan bantuan broker Pusat Data.
 
-## Langkah 6: Bind cloudlet ke Mesin Virtual.
+## Langkah 6: Bind cloudlet ke Virtual Machine.
 Penting untuk diingat untuk mengikat (bind) cloudlet ke VM untuk memastikan cloudlet dikirimkan ke VM tertentu seperti yang terlihat di bawah.
 ```
 //bind the cloudlets to the vms. This way, the broker
@@ -206,7 +205,7 @@ Penting untuk diingat untuk mengikat (bind) cloudlet ke VM untuk memastikan clou
 broker.bindCloudletToVm(cloudlet1.getCloudletId(),vm1.getId());
 broker.bindCloudletToVm(cloudlet2.getCloudletId(),vm2.getId());
 ```
-Output di bawah ini menunjukkan cloudlet dikirim ke VM untuk dieksekusi dan menjelaskan cloudlet mana dengan menyertakan ID-nya yang dikirimkan ke mesin virtual mana.
+Output di bawah ini menunjukkan cloudlet dikirim ke VM untuk dieksekusi dan menjelaskan cloudlet mana dengan menyertakan ID-nya yang dikirimkan ke virtual machine mana.
 
 ![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/88020005/35c708bc-da49-433d-802a-24822adcbdc9)
 
