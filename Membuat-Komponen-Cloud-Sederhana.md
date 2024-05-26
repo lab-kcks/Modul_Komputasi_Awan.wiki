@@ -29,7 +29,7 @@ simulasi dimulai. Pertama, jumlah pengguna ditetapkan. Angka ini menunjukkan pen
 percobaan, 1 user berarti ada 1 broker. Makanya, hitungan ini berbanding lurus dengan jumlahnya 
 broker yang diimplementasikan. Metode `getInstance()` digunakan dengan objek Kalender untuk diinisialisasi 
 zona waktu saat ini yang ditetapkan oleh lingkungan runtime java. Oleh karena itu, ini menunjukkan waktu mulainya 
-simulasi. Jika null, maka waktu akan otomatis diambil dari `Calendar.getInstance()`; 
+simulasi. Jika null, maka waktu akan otomatis diambil dari `Calendar.getInstance();`
 Terakhir, kita perlu menentukan apakah diperlukan untuk melacak kejadian simulasi atau tidak. Jika 
 trace_flag diatur ke jejak CloudSim yang perlu ditulis.
 ```
