@@ -43,3 +43,8 @@ Modul 4
 * [Main Component Kubernetes](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Main-Kubernetes-Component)
 * [Contoh Project](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Contoh-Project)
 * [Soal Latihan](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Soal-Latihan-Kubernetes)
+
+Modul 5
+* [Dasar Teori CloudSim](1. https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Dasar-Teori-%E2%80%90-CloudSim)
+* [Arsitektur CloudSim](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Arsitektur-CloudSim)
+* [Instalasi CloudSim](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Instalasi-CloudSim)
