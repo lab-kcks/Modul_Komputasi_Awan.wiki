@@ -21,7 +21,7 @@ algoritma yang diusulkan, parameter yang berbeda akan dipertimbangkan untuk ini 
 
 Berikut langkah-langkah yang diperlukan untuk membuat komponen tersebut beserta cuplikan kodenya dalam bahasa Java:
 
-> Contoh di bawah menggunakan file [CloudSimExample4.java](https://github.com/Cloudslab/cloudsim/blob/master/modules/cloudsim-examples/src/main/java/org/cloudbus/cloudsim/examples/CloudSimExample4.java)
+> Contoh di bawah menggunakan file [CloudSimExample4.java](https://github.com/Cloudslab/cloudsim/blob/master/modules/cloudsim-examples/src/main/java/org/cloudbus/cloudsim/examples/CloudSimExample4.java) yang terdapat di folder org.cloudbus.cloudsim.examples
 
 ## Langkah 1: Menginisialisasi Paket & Library CloudSim
 Langkah ini dibuat dalam metode `main()` yang menunjukkan di mana eksekusi 
