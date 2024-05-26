@@ -48,4 +48,4 @@ Modul 5
 * [Dasar Teori CloudSim](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Dasar-Teori-%E2%80%90-CloudSim)
 * [Arsitektur CloudSim](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Arsitektur-CloudSim)
 * [Instalasi CloudSim](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Instalasi-CloudSim)
-* [Membuat Komponen Cloud Sederhana dengan CloudSim](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Membuat-Komponen-Cloud-Sederhana-dengan-CloudSim)
+* [Membuat Komponen Cloud Sederhana](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Membuat-Komponen-Cloud-Sederhana-dengan-CloudSim)
