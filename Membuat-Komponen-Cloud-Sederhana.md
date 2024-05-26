@@ -23,7 +23,7 @@ Berikut langkah-langkah yang diperlukan untuk membuat komponen tersebut beserta 
 
 > Contoh di bawah menggunakan file [CloudSimExample4.java](https://github.com/Cloudslab/cloudsim/blob/master/modules/cloudsim-examples/src/main/java/org/cloudbus/cloudsim/examples/CloudSimExample4.java)
 
-## Langkah 1: Menginisialisasi Paket & Perpustakaan CloudSim
+## Langkah 1: Menginisialisasi Paket & Library CloudSim
 Langkah ini dibuat dalam metode `main()` yang menunjukkan di mana eksekusi 
 simulasi dimulai. Pertama, jumlah pengguna ditetapkan. Angka ini menunjukkan pengguna saat ini 
 percobaan, 1 user berarti ada 1 broker. Makanya, hitungan ini berbanding lurus dengan jumlahnya 
