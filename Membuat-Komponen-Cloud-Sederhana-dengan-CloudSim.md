@@ -1,4 +1,5 @@
 Ada empat komponen simulasi penting yang diperlukan untuk mengimplementasikan dan menggambarkan lingkungan cloud. Dalam lingkungan cloud pada umumnya, ada empat entitas penting yang harus dibuat untuk menggambarkan infrastruktur virtual konsep komputasi awan yaitu Cloudlets, Virtual Machine, Data Center, dan broker. Gambar di bawah mengilustrasikan bagaimana komponen-komponen ini dapat berinteraksi satu sama lain dalam lingkungan cloud pada umumnya.
+
 ![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/88020005/9bcc6c66-a964-4b75-8a2d-0b6c9fcf4063)
 
 Pengguna cloud mengirimkan permintaan (cloudlets) melalui manajemen cloud ke Data Center (DC). Tujuan dari manajemen cloud adalah untuk mendistribusikan permintaan ini dan menetapkan sumber daya kepada pengguna secara efisien. Di DC, bisa ada lebih dari 1 host, dan, di setiap host, bisa ada lebih dari satu Virtual Machine. Semua komponen diperlukan untuk melakukan simulasi.
