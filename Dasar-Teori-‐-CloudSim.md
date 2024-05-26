@@ -23,3 +23,5 @@ Berikut adalah beberapa alasan untuk memilih CloudSim:
 * Memberikan kebijakan alokasi dan model pemanfaatan yang telah ditentukan sebelumnya untuk mengelola sumber daya, dan juga memungkinkan penerapan algoritme yang ditentukan pengguna.
 * Dokumentasi memberikan contoh pra-kode bagi pengembang baru agar terbiasa dengan kelas dan fungsi dasar.
 * Atasi kemacetan sebelum penerapan untuk mengurangi risiko, menurunkan biaya, meningkatkan kinerja, dan meningkatkan pendapatan.
+
+source : geeksforgeeks
