@@ -166,6 +166,7 @@ vmlist.add(vm2);
 broker.submitVmList(vmlist);
 ```
 Output di bawah ini menggambarkan bahwa program telah berhasil membuat enam mesin virtual (VM) dan menjelaskan VM mana dengan menyertakan ID-nya yang dikirimkan ke Pusat Data mana pada host tertentu dengan bantuan broker Pusat Data.
+
 ![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/88020005/bf1c0e44-5314-466b-aab1-bdb026cdddd0)
 
 ## Langkah 5: Membuat Cloudlet 
