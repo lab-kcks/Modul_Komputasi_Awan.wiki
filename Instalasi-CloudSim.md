@@ -1,4 +1,6 @@
-* Step 1
+* **Step 1**
+***
+
 Download kebutuhan file berikut
 
 > * [CloudSim](https://github.com/Cloudslab/cloudsim/releases/tag/cloudsim-3.0.3)
