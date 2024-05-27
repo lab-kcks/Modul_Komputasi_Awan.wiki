@@ -38,10 +38,40 @@ class WebsiteUser(HttpUser):
 
 ```
 
+3. **Contoh Server Flask Sederhana** : Buat file bernama app.py seperti berikut (jangan lupa install flask terlebih dahulu)
 
+```bash
 
-## Konfigurasi dan Mulai Pengujian
-Buka antarmuka web Locust, biasanya tersedia di [http://localhost:8089](http://localhost:8089), dan konfigurasikan jumlah pengguna serta tingkat pemunculannya. Mulailah pengujian untuk melihat bagaimana sistem Anda menangani beban tersebut.
+from flask import Flask, jsonify
+
+app = Flask(__name__)
+
+@app.route('/get/', methods=['GET'])
+def get_data():
+    response = {
+        "message": "ini adalah endpoint /get/"
+    }
+    return jsonify(response)
+
+if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=5000)
+
+```
+
+Setelah itu run dengan cara ''python app.py''. Server akan ada di http://localhost:5000
+
+4. **Jalankan Locust** : untuk tes server tersebut jalankan command berikut di direktori 'locustfile.py'
+
+```bash
+
+locust -f locustfile.py
+```
+
+setelah itu akses web locust nya dengan masuk ke http://localhost:8089/. inputkan jumlah user, spawn rate, host, dan lama testnya
+
+![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/113072294/9c575739-3a01-49b8-b8b7-92603fc192f3)
+
+setelah itu bisa di tes dan di cek apakah server kuat untuk menerima request tersebut
 
 ## Contoh Kasus Penggunaan
 - **Pengujian Aplikasi Web**: Mensimulasikan ribuan pengguna yang menjelajahi situs web Anda, mengisi formulir, dll.
