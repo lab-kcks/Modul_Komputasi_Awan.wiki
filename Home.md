@@ -28,9 +28,10 @@
     - Setup Kubernetes
     - Main Kubernetes Component
 - **Modul 5 - Load Balancing dan Cloudsim**
-    - Load Balancing
-    - Setup Load Balancer
-    - Cloudsim
-
-
-  
+   
+- Arsitektur CloudSim
+- Instalasi CloudSim
+- Membuat Komponen Cloud Sederhana
+- Algoritma Task Scheduling
+- Load Balancing
+- Soal Latihan
