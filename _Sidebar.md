@@ -49,3 +49,4 @@ Modul 5
 * [Arsitektur CloudSim](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Arsitektur-CloudSim)
 * [Instalasi CloudSim](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Instalasi-CloudSim)
 * [Membuat Komponen Cloud Sederhana](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Membuat-Komponen-Cloud-Sederhana)
+* [Test dengan Locust](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Tes-Beban-Menggunakan-Locust)
