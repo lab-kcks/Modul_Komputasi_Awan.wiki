@@ -14,14 +14,27 @@ Locust adalah alat pengujian beban (load testing) sumber terbuka yang memungkink
 ## Langkah-langkah untuk Pengujian Beban dengan Locust
 
 1. **Instal Locust**: Pastikan Anda telah menginstal Python, kemudian Anda dapat menginstal Locust menggunakan pip:
-   ```bash
-   pip install locust
 ```
+#bash
+
+pip install locust
+```
+
 2. **Setup locustfile.py**: Setelah menginstal locust buat sebuah file bernama locustfile.py yang akan berfungsi sebagai titik awal bagi Locust untuk mensimulasikan pengguna yang mengakses aplikasi web atau API Anda selama pengujian beban.
 
 Contoh locustfile.py:
 
-```bash
+```
+#bash
+
+from locust import HttpUser, task, between
+
+class WebsiteUser(HttpUser):
+    wait_time = between(1, 5)
+
+    @task
+    def about(self):
+        self.client.get("/get/")
 
 ```
 
