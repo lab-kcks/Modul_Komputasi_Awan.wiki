@@ -422,6 +422,6 @@ Pada halaman koleksi, mari buat dokumen baru dengan struktur seperti berikut:
 ```
 > Jangan lupa mengganti nama database dan collection di main.py, kemudian docker-compose up ulang
 
-![all](./img/all.png)
+![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/113072294/e34ecf19-2914-488f-ae7b-55dca01e0d8a)
 
 ---
