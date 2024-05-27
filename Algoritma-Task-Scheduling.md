@@ -40,6 +40,6 @@ Setelah itu kita tinggal menjalankan kodenya dengan kembali lagi ke file RoundRo
 
 ![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/113072294/4bb8f20b-fcbb-42f0-bc19-807b712f3b95)
 
-Sekilas itu dari RoundRobin, selanjutnya bisa dipelajari sendiri untuk yang algoritma FCFS, SJF, dan PSO.
+Sekilas itu dari RoundRobin, selanjutnya bisa dipelajari sendiri untuk yang algoritma FCFS dan SJF.
 
 Cloudsim ini akan sangat berguna untuk menyimulasikan Final Project kalian nanti karena bisa mengatur spek vm dengan cepat tanpa perlu menghapus dan membuat VM lagi di cloud provider dan juga mudah untuk setting load balancing nya.
