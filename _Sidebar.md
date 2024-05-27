@@ -51,3 +51,4 @@ Modul 5
 * [Membuat Komponen Cloud Sederhana](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Membuat-Komponen-Cloud-Sederhana)
 * [Algoritma Task Scheduling](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Algoritma-Task-Scheduling)
 * [Load Balancing](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Load-Balancing)
+* [Soal Latihan](https://github.com/lab-kcks/Modul_Komputasi_Awan/wiki/Soal-Latihan-load-balancer)
