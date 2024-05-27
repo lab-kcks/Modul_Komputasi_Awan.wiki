@@ -1,0 +1,2 @@
+1. Pada Cloudsim bandingkan kecepatan RoundRobin, SJF, dan FCFS. Lalu tentukan mana yang paling cepat, paling lambat, lalu analisis kenapa (Jadikan konsisten dulu hasil kecepatannya)
+2. Jalankan contoh program Load Balancing-Nginx-MongoDB-Docker yang di halaman sebelum ini
