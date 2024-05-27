@@ -17,7 +17,13 @@ Locust adalah alat pengujian beban (load testing) sumber terbuka yang memungkink
    ```bash
    pip install locust
 ```
-2. 
+2. **Setup locustfile.py**: Setelah menginstal locust buat sebuah file bernama locustfile.py yang akan berfungsi sebagai titik awal bagi Locust untuk mensimulasikan pengguna yang mengakses aplikasi web atau API Anda selama pengujian beban.
+
+Contoh locustfile.py:
+
+```bash
+
+```
 
 
 
