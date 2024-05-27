@@ -398,14 +398,15 @@ docker-compose up --build
 
 Kemudiian buka ```localhost``` dan coba refresh beberapa kali
 
-![A](./img/A.png)
+![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/113072294/e8ae01f4-cdda-4737-862c-e35b37dc6e4d)
 
-![B](./img/B.png)
+![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/113072294/08b656e4-9907-4943-82ef-f571f3b42774)
 
-![C](./img/C.png)
+![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/113072294/438c5663-c9db-4bf9-adce-bf77decbc6e3)
 
 untuk setup mongodb, maka buka ```localhost:8082```, kemudian masukkan username dan password yang sudah ditentukan sebelumnya.
-![mongodb](./img/mongodb.png)
+
+![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/113072294/72a789b8-8a9c-45c9-a5c8-332e5eaad2fc)
 
 Langkagh selanjutnya:
 ```masukkan nama databse baru > Tekan create database > Buka database > masukkan nama koleksi baru > tekan Create collection```
