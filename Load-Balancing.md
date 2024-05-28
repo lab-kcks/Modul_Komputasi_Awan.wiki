@@ -408,7 +408,7 @@ untuk setup mongodb, maka buka ```localhost:8082```, kemudian masukkan username 
 
 ![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/113072294/72a789b8-8a9c-45c9-a5c8-332e5eaad2fc)
 
-Langkagh selanjutnya:
+Langkah selanjutnya:
 ```masukkan nama databse baru > Tekan create database > Buka database > masukkan nama koleksi baru > tekan Create collection```
 
 Pada halaman koleksi, mari buat dokumen baru dengan struktur seperti berikut:
@@ -423,5 +423,62 @@ Pada halaman koleksi, mari buat dokumen baru dengan struktur seperti berikut:
 > Jangan lupa mengganti nama database dan collection di main.py, kemudian docker-compose up ulang
 
 ![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/113072294/e34ecf19-2914-488f-ae7b-55dca01e0d8a)
+
+### Locust
+
+Setelah itu instal locust dengan cara ```pip install locust``` lalu buat buat kode locustfile.py nya seperti dibawah
+
+```bash
+from locust import HttpUser, task, between
+
+class HelloWorldUser(HttpUser):
+    wait_time = between(0.5, 2.5)
+    # a = 0
+    # b = 0
+    # c = 0 
+
+    @task
+    def test_index(self):
+        response = self.client.get('/')
+        message = response.json()['message']
+        # print(message)
+        # if message == 'This is server A':
+        #     self.a += 1
+        # elif message == 'This is server B':
+        #     self.b += 1
+        # elif message == 'This is server C':
+        #     self.c += 1
+        
+        # print(f'A: {self.a}, B: {self.b}, C: {self.c}')
+    
+    @task
+    def test_fast(self):
+        self.client.get('/fast')
+    
+    @task
+    def test_slow(self):
+        self.client.get('/slow')
+    
+    @task
+    def test_slow(self):
+        self.client.get('/all')
+
+    @task
+    def test_get_id(self):
+        response = self.client.get('/get/[ID]')
+        message = response.json()['message']
+        # if message == 'A':
+        #     self.a += 1
+        # elif message == 'B':
+        #     self.b += 1
+        # elif message == 'C':
+        #     self.c += 1
+        
+        # print(f'A: {self.a}, B: {self.b}, C: {self.c}')
+```
+
+lalu di terminal masukkan command ```locust``` lalu akses di localhost:8089
+
+test endpoint loadbalancer nginx nya disitu
 
 ---
