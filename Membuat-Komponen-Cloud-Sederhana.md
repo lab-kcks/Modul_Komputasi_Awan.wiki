@@ -23,7 +23,7 @@ Berikut langkah-langkah yang diperlukan untuk membuat komponen tersebut beserta 
 
 > Contoh di bawah menggunakan file [CloudSimExample4.java](https://github.com/Cloudslab/cloudsim/blob/master/modules/cloudsim-examples/src/main/java/org/cloudbus/cloudsim/examples/CloudSimExample4.java) yang terdapat di folder org.cloudbus.cloudsim.examples
 
-Sebelum menjalankan programnya, pastikan telah mengubah JDK Compliancenya menggunakan **versi 1.7** dengan cara klik kanan folder cloudsim kalian > Properties > Java Compiler.
+Sebelum menjalankan programnya, pastikan telah mengubah JDK Compliancenya menggunakan **level 1.7** dengan cara klik kanan folder cloudsim kalian > Properties > Java Compiler.
 ![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/88020005/c3ecb3d6-781c-43c3-8959-bd9f1dc323c0)
 
 
