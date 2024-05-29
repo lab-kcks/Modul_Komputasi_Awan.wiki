@@ -37,3 +37,8 @@ Klik Next dan pergi ke Libraries -> Add External JARs. Sekarang telusuri folder 
 * ### **Step 6**
 Terakhir, klik Finish dan tunggu hingga proyek selesai dibangun. Setelah proyek selesai dibuat, dari Project Explorer Anda dapat mengklik proyek Anda dan dari menu drop-down pergi ke contoh -> org.cloudbus.cloudsim.examples di mana Anda dapat menemukan kode contoh yang sudah ditulis sebelumnya dan mencoba menjalankannya.
 ![image](https://github.com/lab-kcks/Modul_Komputasi_Awan/assets/99706251/573c69a5-7623-4328-ae7e-cb86a3f93266)
+
+
+Video Tutorial menyiapkan tools dan instalasi:
+
+[![Tutorial](https://img.youtube.com/vi/OZRbkkEuQMI/0.jpg)](https://www.youtube.com/watch?v=OZRbkkEuQMI "Ditonton bagus-bagus yaw") 
