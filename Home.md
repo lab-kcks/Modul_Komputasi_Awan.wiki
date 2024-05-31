@@ -5,7 +5,7 @@
 ## Daftar isi
 - **Modul 1 - Vagrant**
     - Dasar Teori
-    - Instalasi
+    - Installasi
     - Membuat Virtualisasi
     - Konfigurasi Resource Virtual Machine
     - Cara Bermain
@@ -14,7 +14,7 @@
     - Provisioning Aplikasi pada Virtual Machine
 - **Modul 2 - Ansible**
     - Dasar Teori
-    - Instalasi
+    - Installasi
     - Terminologi Dasar
     - Simple Provisioning Vagrant dengan Ansible
     - Provisioning Multiple VM dengan Ansible
