@@ -1,20 +1,20 @@
 # Modul Komputasi Awan
 
-> Modul ini dibuat sebagai penunjang kegiatan sesi lab dan praktikum yang disusun oleh tim asisten mata kuliah Teknologi Komputasi Awan 2024 - Departemen Teknologi Informasi ITS.
+> Modul ini dibuat untuk menunjang kegiatan sesi lab dan praktikum yang disusun oleh tim asisten mata kuliah Teknologi Komputasi Awan 2024 - Departemen Teknologi Informasi ITS.
 
 ## Daftar isi
 - **Modul 1 - Vagrant**
     - Dasar Teori
-    - Installasi
+    - Instalasi
     - Membuat Virtualisasi
     - Konfigurasi Resource Virtual Machine
     - Cara Bermain
-    - Konfigurasi Internet Pada Virtual Machine
-    - Sinkronisasi folder
-    - Provisioning aplikasi pada virtual machine
+    - Konfigurasi Internet pada Virtual Machine
+    - Sinkronisasi Folder
+    - Provisioning Aplikasi pada Virtual Machine
 - **Modul 2 - Ansible**
     - Dasar Teori
-    - Installasi
+    - Instalasi
     - Terminologi Dasar
     - Simple Provisioning Vagrant dengan Ansible
     - Provisioning Multiple VM dengan Ansible
