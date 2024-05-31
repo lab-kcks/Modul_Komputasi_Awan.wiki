@@ -15,8 +15,12 @@
 - **Modul 2 - Ansible**
     - Dasar Teori
     - Installasi
+    - Terminologi Dasar
+    - Simple Provisioning Vagrant dengan Ansible
+    - Provisioning Multiple VM dengan Ansible
 - **Modul 3 - Docker**
     - Virtual Machine vs Container
+    - Docker Instalasi
     - Docker
     - Docker Image
     - Docker Container
@@ -27,10 +31,12 @@
     - Kubernetes
     - Setup Kubernetes
     - Main Kubernetes Component
+    - Contoh Project
 - **Modul 5 - Cloudsim dan Load Balancing**
     - Arsitektur CloudSim
     - Instalasi CloudSim
     - Membuat Komponen Cloud Sederhana
     - Algoritma Task Scheduling
     - Load Balancing
-    - Soal Latihan
+
+
