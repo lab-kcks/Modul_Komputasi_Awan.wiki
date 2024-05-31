@@ -1,6 +1,6 @@
 # Modul Komputasi Awan
 
-> Modul ini bertujuan sebagai penunjang kegiatan sesi lab dan praktikum yang disusun oleh tim asisten mata kuliah Komputasi Awan 2024 - Departemen Teknologi Informasi ITS.
+> Modul ini bertujuan sebagai penunjang kegiatan sesi lab dan praktikum yang disusun oleh tim asisten mata kuliah Teknologi Komputasi Awan 2024 - Departemen Teknologi Informasi ITS.
 
 ## Daftar isi
 - **Modul 1 - Vagrant**
